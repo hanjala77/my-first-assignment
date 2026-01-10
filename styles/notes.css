@@ -1,0 +1,78 @@
+body {
+  background-color: #f1f0f0;
+  margin-left: 0%;
+}
+/* Container for the whole section */
+.features-section {
+  background-color: #f8f8f8;
+  padding: 80px 20px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: sans-serif;
+}
+/* Heading & Subtitle Styling */
+.section-intro h2 {
+  font-size: 32px;
+  color: #001a33; /* Dark Navy from Figma */
+  margin-bottom: 10px;
+}
+
+.section-intro p {
+  color: #222324; /* Grey color from Figma styles */
+  margin-bottom: 50px;
+}
+
+/* Flexbox Row for Cards */
+.cards-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px; /* Gap matches Figma "Gap: 16" */
+}
+
+/* Individual Card Styling */
+.feature-card {
+  
+  background: #ffffff;
+  width: 322px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+/* Circular Icon Styling */
+.icon-box {
+  width: 60px; /* Width/Height from Figma icon box */
+  height: 60px;
+  border-radius: 50%; /* Makes it a circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.icon-box img {
+  width: 24px;
+}
+
+/* Specific Figma Icon Colors */
+.icon-red       { background-color: #F95555; } /* Red color from Figma selection */
+.icon-orange    { background-color: #FF9F43; }
+.icon-coral     { background-color: #FF6B6B; }
+.icon-light-red { background-color: #FF5E5E; }
+
+/* Text inside cards */
+.feature-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #001a33;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #627382;
+  line-height: 1.5;
+}
