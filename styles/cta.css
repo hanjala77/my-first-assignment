@@ -1,39 +1,39 @@
-/* Black background for the far sides */
+
 .cta-outer-wrapper {
-  background-color: #f8f8f8; /* Dark background matches banner */
-  padding: 0 0 80px 0;      /* Bottom padding to end the page nicely */
+  background-color: #f8f8f8; 
+  padding: 0 0 80px 0; 
 }
 
-/* The White Section box */
+
 .cta-white-box {
   background-color: #F7F6F2;
-  width: 94%;                /* Matches the width of your other sections */
+  width: 94%;               
   max-width: 1400px;
-  margin: 0 auto;            /* Centers the white box */
-  padding: 100px 20px;       /* Large vertical space for a clean look */
+  margin: 0 auto;        
+  padding: 100px 20px;      
   text-align: center;
-  border-radius: 0 0 24px 24px; /* Rounds bottom corners to finish the "island" */
+  border-radius: 0 0 24px 24px;
 }
 
-/* Main Heading */
+
 .cta-white-box h2 {
   font-size: 36px;
-  color: #001a33;            /* Dark Navy from Figma */
+  color: #001a33;  
   margin-bottom: 15px;
   font-weight: 700;
 }
 
-/* Subtitle under heading */
+
 .cta-subtitle {
-  color: #627382;            /* Grey from Figma styles */
+  color: #627382; 
   font-size: 16px;
   line-height: 1.6;
   margin-bottom: 40px;
 }
 
-/* THE BUTTON */
+
 .btn-green-large {
-  background-color: #30B868; /* Exact Green from Figma */
+  background-color: #30B868;
   color: #ffffff;
   padding: 16px 32px;
   border-radius: 8px;
@@ -45,10 +45,10 @@
 
 .btn-green-large:hover {
   background-color: #28a05a;
-  transform: translateY(-2px); /* Subtle lift on hover */
+  transform: translateY(-2px); 
 }
 
-/* Tiny note under the button */
+
 .cta-footer-note {
   color: #a3abb2;
   font-size: 13px;

@@ -1,19 +1,19 @@
-/* Full width dark background */
+
 .footer-section {
-  background-color: #000a14; /* Dark navy color from Figma */
-  padding: 80px 0 30px 0;    /* Spacing matches Figma '80' and '30' */
+  background-color: #000a14;
+  padding: 80px 0 30px 0;    
   color: #ffffff;
   font-family: sans-serif;
 }
 
-/* Centered container */
+
 .footer-container {
-  max-width: 1200px;         /* Matches your banner width */
+  max-width: 1200px;  
   margin: 0 auto;
   padding: 0 20px;
 }
 
-/* Flexbox for Logo and Socials */
+
 .footer-main {
   display: flex;
   justify-content: space-between;
@@ -22,10 +22,10 @@
 }
 
 .footer-logo img {
-  height: 40px;              /* Adjust based on your logo size */
+  height: 40px;  
 }
 
-/* Social Links styling */
+
 .footer-socials {
   text-align: right;
 }
@@ -45,7 +45,7 @@
 
 .social-icons img {
   width: 20px;
-  filter: invert(1);         /* Makes icons white if they are black */
+  filter: invert(1);
   opacity: 0.8;
   transition: 0.3s;
 }
@@ -54,19 +54,19 @@
   opacity: 1;
 }
 
-/* Divider Line */
+
 .footer-divider {
   border: 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.1); /* Subtle white line */
+  border-top: 1px solid rgba(255, 255, 255, 0.1); 
   margin-bottom: 30px;
 }
 
-/* Copyright text */
+
 .footer-bottom {
   text-align: center;
 }
 
 .footer-bottom p {
   font-size: 13px;
-  color: #627382;            /* Grey color from your text styles */
+  color: #627382;  
 }

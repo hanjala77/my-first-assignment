@@ -1,43 +1,41 @@
 
-/* Background wrapper to keep the black sides */
+
 .brain-section-wrapper {
-  background-color: #f8f8f8; /* Dark background */
-     /* Space between this and the section above */
+  background-color: #f8f8f8; 
 }
 
-/* The White Box */
+
 .brain-container {
   background-color: #f8f8f8;
   width: 94%;
   max-width: 1400px;
   margin: 0 auto;
   padding: 80px 5%;
-   /* Rounds only the bottom corners */
   display: flex;
-  align-items: center; /* Vertically centers the text with the image */
-  gap: 60px;           /* Space between image and text */
+  align-items: center; 
+  gap: 60px;         
 }
 
-/* Image Side */
+
 .brain-image-side {
   flex: 1;
 }
 
 .brain-image-side img {
   width: 100%;
-  max-width: 600px; /* Matches your Figma measurement */
+  max-width: 600px;
   height: auto;
   display: block;
 }
 
-/* Text Side */
+
 .brain-text-side {
   flex: 1;
-  text-align: left; /* Text is left-aligned in this section */
+  text-align: left; 
 }
 
 .sub-heading {
-  color: #30B868; /* Your Figma green */
+  color: #30B868;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -59,7 +57,7 @@
   margin-bottom: 30px;
 }
 
-/* Feature List Styling */
+
 .check-list {
   list-style: none;
   padding: 0;
@@ -73,7 +71,7 @@
   align-items: center;
 }
 
-/* Creating the green checkmark icon using CSS */
+
 .check-list li::before {
   content: '✔';
   display: inline-block;

@@ -1,94 +1,83 @@
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: 'Inter', sans-serif;
-  background-color: #0d1117;
-  color: white;
-}
-
-/* Banner Container */
 .hero-banner {
   min-height: 90vh; 
   display: flex;
   align-items: center; 
   justify-content: center; 
   text-align: center;
-  
 
-  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('styles/hero-bg.png');
+  
+  /* FIX: Ensure this path correctly points to your image */
+  background-image: linear-gradient(rgba(13, 17, 23, 0.8), rgba(13, 17, 23, 0.8)), url('../assets/hero-bg.png'); 
+  
   background-size: cover;
   background-position: center;
+  background-repeat: no-repeat; /* Prevents tiling if image is small */
   padding: 0 20px;
 }
 
 .container {
-  max-width: 850px;
+  max-width: 800px; /* Matched to your "maxwaith 800px" Figma note */
 }
 
 .badge {
   display: inline-block;
-  background-color: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  padding: 8px 16px;
+  background-color: #ffffff; /* Matches "Early Access Now Open" pill in Figma */
+  color: #30B868;
+  padding: 6px 16px;
   border-radius: 50px;
   font-size: 14px;
+  font-weight: 600;
   margin-bottom: 24px;
 }
 
-/* Heading Styling */
 h1 {
-  font-size: 3.5rem;
-  line-height: 1.2;
+  font-size: 4rem; /* Larger to match "Structured Thinking" style */
+  line-height: 1.1;
   margin-bottom: 20px;
+  font-weight: 800;
+  color: #ffffff;
+  
 }
 
 .highlight {
-  color: #30B868;
+  color: #30B868; 
 }
 
 .hero-desc {
-  font-size: 1.2rem;
+  font-size: 1.25rem;
   color: #a3abb2; 
   line-height: 1.6;
   margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .cta-group {
   display: flex;
-  gap: 20px;
+  gap: 16px; 
   justify-content: center;
 }
 
 .btn-primary {
   background-color: #30B868;
   color: white;
-  padding: 15px 30px;
+  padding: 15px 32px;
   border-radius: 8px;
   text-decoration: none;
   font-weight: bold;
-  transition: 0.3s;
+  display: flex;
+  align-items: center;
 }
 
 .btn-secondary {
-  background-color: transparent;
+  background-color: #1e1e1e;
   color: white;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  padding: 15px 30px;
+  border: 1px solid #ffffff;
+  padding: 15px 32px;
   border-radius: 8px;
   text-decoration: none;
   font-weight: bold;
-  transition: 0.3s;
-}
-
-.btn-secondary:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-}
-
-.play-icon {
-  margin-right: 8px;
+  display: flex;
+  align-items: center;
 }
